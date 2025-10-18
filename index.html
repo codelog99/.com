@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Code Vault</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #121212;
+      color: white;
+      text-align: center;
+    }
+    h1 {
+      background-color: #a3ff33;
+      color: black;
+      padding: 20px;
+      border-radius: 12px;
+      font-size: 3rem;
+      display: inline-block;
+      margin-top: 20px;
+    }
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 20px;
+    }
+    .card {
+      background-color: #1e1e1e;
+      border-radius: 12px;
+      aspect-ratio: 4 / 3;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.3s, background-color 0.3s;
+      cursor: pointer;
+    }
+    .card:hover {
+      transform: scale(1.05);
+      background-color: #333;
+    }
+    .icon {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      padding: 10px 20px;
+      background-color: #a3ff33;
+      color: black;
+      border-radius: 8px;
+      transition: background-color 0.3s;
+    }
+    a:hover {
+      background-color: #78cc26;
+    }
+  </style>
+</head>
+<body>
+  <h1>Code Vault</h1>
+  <div class="grid-container">
+    <div class="card"><div class="icon">💻</div><p>UI Kit</p><a href="#">Download</a></div>
+    <div class="card"><div class="icon">📄</div><p>Code Snippets</p><a href="#">Download</a></div>
+    <div class="card"><div class="icon">📱</div><p>App Template</p><a href="#">Download</a></div>
+    <div class="card"><div class="icon">🎨</div><p>3D Icons</p><a href="#">Download</a></div>
+    <div class="card"><div class="icon">🔠</div><p>Fonts Pack</p><a href="#">Download</a></div>
+    <div class="card"><div class="icon">🎧</div><p>Sound FX</p><a href="#">Download</a></div>
+  </div>
+</body>
+</html>
